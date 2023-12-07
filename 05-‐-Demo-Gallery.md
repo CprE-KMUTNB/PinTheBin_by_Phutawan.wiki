@@ -1,15 +1,18 @@
 <div class="row">
-  <div class="column">
-    <img src="https://github.com/CprE-KMUTNB/PinTheBin_by_Phutawan/assets/66838025/684ac934-a0a4-4e5a-b3d0-88d11b4312b1">
-    <img src="https://github.com/CprE-KMUTNB/PinTheBin_by_Phutawan/assets/66838025/08132dae-6ea2-4a39-bc05-a441570ef58c">
-    <img src="https://github.com/CprE-KMUTNB/PinTheBin_by_Phutawan/assets/66838025/dbf796c1-debb-4433-875d-fbc2281d390c">
-</div>
-
-
-
-![screencapture-localhost-3000-home-2023-10-19-21_10_39]()
-
-![screencapture-localhost-3000-home-2023-10-19-21_10_50](https://github.com/CprE-KMUTNB/PinTheBin_by_Phutawan/assets/66838025/ac9d90d7-5d0a-4ceb-b53e-06b49ac29d67)
+    <div class="column" align="center">
+        <h3>This is / and /register page</h3>
+        <br>
+        <img src="https://github.com/CprE-KMUTNB/PinTheBin_by_Phutawan/assets/66838025/684ac934-a0a4-4e5a-b3d0-88d11b4312b1">
+        <img src="https://github.com/CprE-KMUTNB/PinTheBin_by_Phutawan/assets/66838025/08132dae-6ea2-4a39-bc05-a441570ef58c">
+    </div>
+    <br>
+    <div class="column" align="center">
+        <h3>This is /home page and sidebar menu</h3>
+        <br>
+        <img src="https://github.com/CprE-KMUTNB/PinTheBin_by_Phutawan/assets/66838025/dbf796c1-debb-4433-875d-fbc2281d390c">
+        <img src="https://github.com/CprE-KMUTNB/PinTheBin_by_Phutawan/assets/66838025/ac9d90d7-5d0a-4ceb-b53e-06b49ac29d67">
+    </div>
+    <br>
 
 ![screencapture-localhost-3000-home-2023-10-19-21_11_09](https://github.com/CprE-KMUTNB/PinTheBin_by_Phutawan/assets/66838025/875b7423-1c56-44c3-a9ed-edd76fbe032c)
 
